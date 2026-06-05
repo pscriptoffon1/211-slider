@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+
+
+    <style>
+        body {
+            margin: 0;
+            background: #111;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .carousel {
+            perspective: 1200px;
+            width: 400px;
+            height: 200px;
+            position: relative;
+        }
+
+        .carousel-inner {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            transform-style: preserve-3d;
+            transition: transform 0.8s ease;
+        }
+
+        .carousel-item {
+            position: absolute;
+            width: 350px;
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 10px;
+            left: 25px;
+        }
+
+        .i1 {
+            transform: rotateY(0deg) translateZ(300px);
+        }
+
+        .i2 {
+            transform: rotateY(60deg) translateZ(300px);
+        }
+
+        .i3 {
+            transform: rotateY(120deg) translateZ(300px);
+        }
+
+        .i4 {
+            transform: rotateY(180deg) translateZ(300px);
+        }
+
+        .i5 {
+            transform: rotateY(240deg) translateZ(300px);
+        }
+
+        .i6 {
+            transform: rotateY(300deg) translateZ(300px);
+        }
+
+        .i11 {
+            transform: rotateY(0deg) rotateX(40deg) translateZ(300px);
+        }
+
+        .i111 {
+            transform: rotateY(0deg) rotateX(100deg) translateZ(300px);
+        }
+
+        .i22 {
+            transform: rotateY(60deg) rotateX(40deg) translateZ(300px);
+        }
+
+        .i33 {
+            transform: rotateY(120deg) rotateX(40deg) translateZ(300px);
+        }
+
+        .i44 {
+            transform: rotateY(180deg) rotateX(40deg) translateZ(300px);
+        }
+
+        .i55 {
+            transform: rotateY(240deg) rotateX(40deg) translateZ(300px);
+        }
+
+        .i66 {
+            transform: rotateY(300deg) rotateX(40deg) translateZ(300px);
+        }
+
+        .i9 {
+            border-top-left-radius: 500%;
+            border-top-right-radius: 500%;
+            width: 300px;
+        }
+          .i111 {
+            border-radius: 50%;
+            width: 320px;
+             height: 320px;
+            
+        }
+
+        .dots {
+            position: absolute;
+            bottom: -40px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .dot {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            background: #888;
+            margin: 5px;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        .dot.active {
+            background: #fff;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item i9 i111" style="background-image:url('https://picsum.photos/id/1015/600/400');">
+            </div>
+            <div class="carousel-item i9 i11" style="background-image:url('https://picsum.photos/id/1015/600/400');">
+            </div>
+            <div class="carousel-item i1" style="background-image:url('https://picsum.photos/id/1015/600/400');"></div>
+            <div class="carousel-item i9 i22" style="background-image:url('https://picsum.photos/id/1015/600/400');">
+            </div>
+            <div class="carousel-item i2" style="background-image:url('https://picsum.photos/id/1011/600/400');"></div>
+            <div class="carousel-item i9 i33" style="background-image:url('https://picsum.photos/id/1015/600/400');">
+            </div>
+            <div class="carousel-item i3" style="background-image:url('https://picsum.photos/id/1016/600/400');"></div>
+            <div class="carousel-item i9 i44" style="background-image:url('https://picsum.photos/id/1015/600/400');">
+            </div>
+            <div class="carousel-item i4"
+                style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJGRPzn7p0iresNG3SRxzEciTvOxDJeZT2EQ&s');">
+            </div>
+            <div class="carousel-item i9 i55" style="background-image:url('https://picsum.photos/id/1015/600/400');">
+            </div>
+            <div class="carousel-item i5"
+                style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJGRPzn7p0iresNG3SRxzEciTvOxDJeZT2EQ&s');">
+            </div>
+            <div class="carousel-item i9 i66" style="background-image:url('https://picsum.photos/id/1015/600/400');">
+            </div>
+            <div class="carousel-item i6"
+                style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJGRPzn7p0iresNG3SRxzEciTvOxDJeZT2EQ&s');">
+            </div>
+        </div>
+
+        <div class="dots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<script type="text/javascript" src="script.js"></script>
